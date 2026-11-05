@@ -117,9 +117,9 @@ const Home = () => {
       image:
         "https://res.cloudinary.com/dob0mslox/image/upload/v1770966666/ypgsreubmko9uiha0f4c.png",
       features: [
-        "Advanced filtering system",
-        "Secure user authentication",
-        "Redux state management",
+        // "Advanced filtering system",
+        // "Secure user authentication",
+        // "Redux state management",
       ],
     },
     {
@@ -129,13 +129,32 @@ const Home = () => {
       tech: ["React.js", "Node.js", "OpenAI", "SQL"],
       category: "AI",
       github: personalInfo.github,
-      demo: "https://chatbot.devmnrv.com/NewChat",
+      demo: "https://cuecare.meanrev.com/Login",
       image:
         "https://res.cloudinary.com/dob0mslox/image/upload/v1770966665/otgk0md5trtwqkeet3ds.png",
       features: [
-        "Secure authentication with JWT",
-        "OpenAI integration",
-        "Admin configuration panels",
+        // "Secure authentication with JWT",
+        // "OpenAI integration",
+        // "Admin configuration panels",
+      ],
+    },
+    {
+      title: "Veda Structure",
+      description:
+        "A comprehensive Vedic astrology and ritual services platform featuring online Puja, Yagya, Homa, Japa, and Path bookings, an admin management system, and secure online payments.",
+      tech: ["React.js", "Node.js", "PostgreSQL", "Cashfree"],
+      category: "Full Stack",
+      github: personalInfo.github,
+      demo: "https://vedastructure.com",
+      image:
+        "https://res.cloudinary.com/dob0mslox/image/upload/f_auto/q_auto/hdf6jgb6lnsb3aayo42x.png",
+      features: [
+        // "Dynamic Puja, Yagya, Homa, Japa, and Path service catalogues",
+        // "Admin dashboard for managing services, categories, pricing, Samagri, and FAQs",
+        // "Dynamic single-page ritual booking flows",
+        // "Cashfree payment gateway integration",
+        // "Service-specific pricing and availability management",
+        // "SEO management and responsive user interface",
       ],
     },
     {
@@ -149,9 +168,9 @@ const Home = () => {
       image:
         "https://res.cloudinary.com/dob0mslox/image/upload/v1770966664/y2tvphtkkbdf2t0jh1vc.png",
       features: [
-        "Google Calendar API integration",
-        "AI resume parsing",
-        "Automated event creation",
+        // "Google Calendar API integration",
+        // "AI resume parsing",
+        // "Automated event creation",
       ],
     },
   ];
